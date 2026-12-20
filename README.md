@@ -527,14 +527,15 @@
 ---
 
 <details open>
-<summary><strong>15. Topological Data Analysis -- A Novel Effective Approach for Feature Extraction :trophy: Best Paper Award</strong></summary>
+<summary><strong>15. Topological Data Analysis -- A Novel and Effective Approach for Feature Extraction :trophy: Best Paper Award</strong></summary>
 
 <br>
 
 | | |
 |:---|:---|
-| **Authors** | **Joshi, M.** |
-| **Conference** | *International Conference on Intelligent Vision and Computing (ICIVC-2021)*, Oman |
+| **Authors** | Joshi, D.; Nagwanshi, K. K.; Choubey, N. S.; **Joshi, M. A.**; Pathak, S. |
+| **Conference** | *International Conference on Intelligent Vision and Computing (ICIVC 2021)* |
+| **Proceedings** | Springer, 2022, pp. 500–506. [DOI: 10.1007/978-3-030-97196-0_41](https://doi.org/10.1007/978-3-030-97196-0_41) |
 | **Award** | :trophy: **Best Paper Award** |
 
 **Contribution:** Proposes a novel TDA-based feature extraction framework that leverages persistent homology and topological summaries to generate discriminative features for downstream machine learning tasks. Awarded Best Paper for its innovative methodology and strong empirical results.
@@ -799,12 +800,16 @@ If you use or reference any of the publications listed here, please cite the app
 }
 
 @inproceedings{joshi2021tda_feature,
-  title     = {Topological Data Analysis -- A Novel Effective Approach
+  title     = {Topological Data Analysis -- A Novel and Effective Approach
                for Feature Extraction},
-  author    = {Joshi, Milan},
-  booktitle = {International Conference on Intelligent Vision and Computing (ICIVC-2021)},
-  address   = {Oman},
-  year      = {2021},
+  author    = {Joshi, Dhananjay and Nagwanshi, Kapil Kumar and Choubey, Nitin S. and Joshi, Milan A. and Pathak, Sunil},
+  booktitle = {Proceedings of the International Conference on Intelligent Vision and Computing (ICIVC 2021)},
+  editor    = {Sharma, Harish and Vyas, Vivek Kumar and Pandey, Rajesh Kumar and Prasad, Mukesh},
+  publisher = {Springer},
+  address   = {Cham},
+  year      = {2022},
+  pages     = {500--506},
+  doi       = {10.1007/978-3-030-97196-0_41},
   note      = {Best Paper Award}
 }
 ```
