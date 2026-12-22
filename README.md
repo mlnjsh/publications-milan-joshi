@@ -804,7 +804,7 @@ If you use or reference any of the publications listed here, please cite the app
                for Feature Extraction},
   author    = {Joshi, Dhananjay and Nagwanshi, Kapil Kumar and Choubey, Nitin S. and Joshi, Milan A. and Pathak, Sunil},
   booktitle = {Proceedings of the International Conference on Intelligent Vision and Computing (ICIVC 2021)},
-  editor    = {Sharma, Harish and Vyas, Vivek Kumar and Pandey, Rajesh Kumar and Prasad, Mukesh},
+  editor    = {Sharma, Harish and Vyas, Vijay Kumar and Pandey, Rajesh Kumar and Prasad, Mukesh},
   publisher = {Springer},
   address   = {Cham},
   year      = {2022},
